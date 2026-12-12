@@ -55,7 +55,7 @@ As the primary CAD lead in my first year of FRC, I was responsible for modeling 
 Leading the CAD for an entire robot involves more than just 3D modeling; it involves managing the mental strain of late nights and the weight of knowing the entire build team relies on my designs to begin their work. My motivation stemmed from a desire to deliver for my team and a goal to pursue engineering at the university level.
 
 ### Lessons Learned
-This project was a massive learning curve. While I am incredibly proud of the final robot, I recognize a "million things" I can improve on. From correcting tolerancing errors mid-build to refining the master-sketch workflow, this project has built a foundation for my future as a mechanical designer.
+This project was a massive learning curve. While I am incredibly proud of the final robot, I recognize a million things I can improve on. From correcting tolerancing errors mid-build to refining the master-sketch workflow, this project has built a foundation for my future as a mechanical designer.
 
 ---
 
@@ -79,19 +79,9 @@ This project was a massive learning curve. While I am incredibly proud of the fi
 | :---: | :---: | :---: |
 | ![Intake Front](Images/Intake/Intake%20Front.png) | ![Intake Side](Images/Intake/Intake%20Side.png) | ![Intake Isometric](Images/Intake/Intake%20Isometric.png) |
 
-### Indexer & Drum Shooter Gallery
-| View | Rendering |
-| :--- | :--- |
-| **Front** | ![Shooter Front](Reference/Front.png) |
-| **Back** | ![Shooter Back](Reference/Back.png) |
-| **Top** | ![Shooter Top](Reference/Top.png) |
-| **Left** | ![Shooter Left](Reference/Left.png) |
-| **Right** | ![Shooter Right](Reference/Right.png) |
-| **Isometric** | ![Shooter Isometric](Reference/Isometric_Shooter.png) |
-
 ### Drawer-Slider Hopper Deployment (In vs. Out)
 | View | Hopper Stowed (In) | Hopper Deployed (Out) |
-| :--- | :--- | :--- |
+| :--- | :---: | :---: |
 | **Isometric** | ![Isometric Hopper In](Images/Isometric%20Robot/Hopper%20In.png) | ![Isometric Hopper Out](Images/Isometric%20Robot/Hopper%20Out.png) |
 | **Side** | ![Side Hopper In](Images/Side%20Robot/Hopper%20In.png) | ![Side Hopper Out](Images/Side%20Robot/Hopper%20Out.png) |
 
@@ -106,6 +96,5 @@ Explore the interactive 3D CAD models directly in your browser via OnShape:
 - 🔗 [**Shooter Subsystem Assembly - Andrew's Interpretation (OnShape)**](https://cad.onshape.com/documents/583f329679eb2b6c7ff7f2b6/w/5cb4f73d87706884025b5d0a/e/86b75da3db7388c2786ff854)
 
 ### Documentation & Local Files
-- [**Image Gallery**](./Images/) — High-resolution subsystem renderings and assembly screenshots.
-- [**CAD Directory**](./CAD/) — Contains local `.step` CAD files.
+
 - [**Link Reference**](./Link.txt) — Direct text links to OnShape documents.
