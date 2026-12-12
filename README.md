@@ -9,7 +9,7 @@ I am a high school student at Sir Wilfrid Laurier Secondary School in London, On
 
 ### 2026 FRC Robot (Ramferno Team 3756)
 - Complete design of our team's 2026 FIRST Robotics Competition robot, featuring a swerve chassis, ground-pickup intake, active indexer, and custom turreted shooter prototype.
-- **Technologies used:** SolidWorks, OnShape, Blueprints/DFM
+- **Technologies used:** SolidWorks, OnShape, DFM
 - [View Project Details](2026-FRC-Robot/README.md)
 
 ### Robotic Arm

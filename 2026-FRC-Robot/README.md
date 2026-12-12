@@ -61,24 +61,51 @@ This project was a massive learning curve. While I am incredibly proud of the fi
 
 ## Key Skills & Technologies
 - **Parametric Modeling Expert:** Managed the robot's digital twin in **OnShape**, preferring its cloud-based collaboration and strong FRC community support for this scale of project.
-- **Industrial DFM:** Coordinated with **ARMO Tool** using 3D STEP and 2D technical drawings.
+- **Industrial DFM:** Coordinated with **ARMO Tool** using 3D STEP models.
 - **Strategic Prototyping:** Evaluated mechanical trade-offs between turreted and fixed-position scoring systems.
 - **Workflow Optimization:** Currently refining master-sketching techniques and FeatureScript integration for faster, more reliable design cycles.
-
 
 ---
 
 ## Subsystem Views & CAD Renderings
 
-| Subsystem | Front/Top View | Isometric View |
-| :--- | :---: | :---: |
-| **Complete Assembly** | ![Front View](Images/assembly_front.png) | ![Isometric View](Images/assembly_iso.png) |
-| **Intake System** | ![Intake View](Images/intake.png) | ![Intake Isometric](Images/intake_iso.png) |
-| **Drum Shooter** | ![Shooter View](Images/shooter.png) | ![Shooter Isometric](Images/shooter_iso.png) |
+### Swerve Drivetrain & Chassis
+| Top View | Isometric View |
+| :---: | :---: |
+| ![Top Drivetrain](./Images/Drivetrain/Top%20Drivetrain.png) | ![Isometric Drivetrain](./Images/Drivetrain/Isometric%20Drivetrain.png) |
+
+### Intake Subsystem
+| Front View | Side View | Isometric View |
+| :---: | :---: | :---: |
+| ![Intake Front](./Images/Intake/Intake%20Front.png) | ![Intake Side](./Images/Intake/Intake%20Side.png) | ![Intake Isometric](./Images/Intake/Intake%20Isometric.png) |
+
+### Indexer & Drum Shooter Gallery
+| View | Rendering |
+| :--- | :--- |
+| **Front** | ![Shooter Front](./Reference/Front.png) |
+| **Back** | ![Shooter Back](./Reference/Back.png) |
+| **Top** | ![Shooter Top](./Reference/Top.png) |
+| **Left** | ![Shooter Left](./Reference/Left.png) |
+| **Right** | ![Shooter Right](./Reference/Right.png) |
+| **Isometric** | ![Shooter Isometric](./Reference/Isometric_Shooter.png) |
+
+### Drawer-Slider Hopper Deployment (In vs. Out)
+| View | Hopper Stowed (In) | Hopper Deployed (Out) |
+| :--- | :--- | :--- |
+| **Isometric** | ![Isometric Hopper In](./Images/Isometric%20Robot/Hopper%20In.png) | ![Isometric Hopper Out](./Images/Isometric%20Robot/Hopper%20Out.png) |
+| **Side** | ![Side Hopper In](./Images/Side%20Robot/Hopper%20In.png) | ![Side Hopper Out](./Images/Side%20Robot/Hopper%20Out.png) |
 
 ---
 
-## CAD Files & Documentation
+## Interactive 3D Models & CAD Files
 
-- [**CAD Folder**](./CAD/) — Contains `.step` or `.stl` files of the assembly and individual subsystems.
-- [**Blueprints / Drawings**](./CAD/) — Technical drawings prepared for ARMO Tool and in-house manufacturing.
+### OnShape CAD Links (Cloud Viewers)
+Explore the interactive 3D CAD models directly in your browser via OnShape:
+- 🔗 [**Swerve Drivetrain Assembly (OnShape)**](https://cad.onshape.com/documents/a5dc3de1c8d0c94432fe509c/w/58d8c573fe0087e6279c1a0d/e/c90ae3f8ab2cd130f9e5687c?renderMode=0&uiState=6b1db826aacd42f453ac1d54)
+- 🔗 [**Intake Subsystem Assembly (OnShape)**](https://cad.onshape.com/documents/abef64f94e095ecdec268927/w/39214d92d56abc10d9bfe0af/e/f91ea26dc53294dacbec4a5b?renderMode=0&uiState=6b1db7de3bafc1039a89139a)
+- 🔗 [**Shooter Subsystem Assembly - Andrew's Interpretation (OnShape)**](https://cad.onshape.com/documents/583f329679eb2b6c7ff7f2b6/w/5cb4f73d87706884025b5d0a/e/86b75da3db7388c2786ff854)
+
+### Documentation & Local Files
+- [**Image Gallery**](./Images/) — High-resolution subsystem renderings and assembly screenshots.
+- [**CAD Directory**](./CAD/) — Contains local `.step` CAD files.
+- [**Link Reference**](./Link.txt) — Direct text links to OnShape documents.
