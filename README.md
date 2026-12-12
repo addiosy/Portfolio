@@ -20,7 +20,7 @@ I am a high school student at Sir Wilfrid Laurier Secondary School in London, On
 ### Gear Ratio Practice
 - A 6-speed manual transmission model designed to practice and visualize the application of gear ratios.
 - **Technologies used:** OnShape
-- [View Project Details](Manual%20Transmission/README.md)
+- [View Project Details](Manual-Transmission/README.md)
 
 ### Robotic Chassis (Work in Progress)
 - A project to practice modeling a FIRST Robotics Competition (FRC) chassis with swerve modules.
