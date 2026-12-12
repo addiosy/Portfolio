@@ -72,28 +72,28 @@ This project was a massive learning curve. While I am incredibly proud of the fi
 ### Swerve Drivetrain & Chassis
 | Top View | Isometric View |
 | :---: | :---: |
-| ![Top Drivetrain](./Images/Drivetrain/Top%20Drivetrain.png) | ![Isometric Drivetrain](./Images/Drivetrain/Isometric%20Drivetrain.png) |
+| ![Top Drivetrain](Images/Drivetrain/Top%20Drivetrain.png) | ![Isometric Drivetrain](Images/Drivetrain/Isometric%20Drivetrain.png) |
 
 ### Intake Subsystem
 | Front View | Side View | Isometric View |
 | :---: | :---: | :---: |
-| ![Intake Front](./Images/Intake/Intake%20Front.png) | ![Intake Side](./Images/Intake/Intake%20Side.png) | ![Intake Isometric](./Images/Intake/Intake%20Isometric.png) |
+| ![Intake Front](Images/Intake/Intake%20Front.png) | ![Intake Side](Images/Intake/Intake%20Side.png) | ![Intake Isometric](Images/Intake/Intake%20Isometric.png) |
 
 ### Indexer & Drum Shooter Gallery
 | View | Rendering |
 | :--- | :--- |
-| **Front** | ![Shooter Front](./Reference/Front.png) |
-| **Back** | ![Shooter Back](./Reference/Back.png) |
-| **Top** | ![Shooter Top](./Reference/Top.png) |
-| **Left** | ![Shooter Left](./Reference/Left.png) |
-| **Right** | ![Shooter Right](./Reference/Right.png) |
-| **Isometric** | ![Shooter Isometric](./Reference/Isometric_Shooter.png) |
+| **Front** | ![Shooter Front](Reference/Front.png) |
+| **Back** | ![Shooter Back](Reference/Back.png) |
+| **Top** | ![Shooter Top](Reference/Top.png) |
+| **Left** | ![Shooter Left](Reference/Left.png) |
+| **Right** | ![Shooter Right](Reference/Right.png) |
+| **Isometric** | ![Shooter Isometric](Reference/Isometric_Shooter.png) |
 
 ### Drawer-Slider Hopper Deployment (In vs. Out)
 | View | Hopper Stowed (In) | Hopper Deployed (Out) |
 | :--- | :--- | :--- |
-| **Isometric** | ![Isometric Hopper In](./Images/Isometric%20Robot/Hopper%20In.png) | ![Isometric Hopper Out](./Images/Isometric%20Robot/Hopper%20Out.png) |
-| **Side** | ![Side Hopper In](./Images/Side%20Robot/Hopper%20In.png) | ![Side Hopper Out](./Images/Side%20Robot/Hopper%20Out.png) |
+| **Isometric** | ![Isometric Hopper In](Images/Isometric%20Robot/Hopper%20In.png) | ![Isometric Hopper Out](Images/Isometric%20Robot/Hopper%20Out.png) |
+| **Side** | ![Side Hopper In](Images/Side%20Robot/Hopper%20In.png) | ![Side Hopper Out](Images/Side%20Robot/Hopper%20Out.png) |
 
 ---
 
