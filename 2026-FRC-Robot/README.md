@@ -71,29 +71,26 @@ This project was a massive learning curve. While I am incredibly proud of the fi
 
 ### Swerve Drivetrain & Chassis
 | Top View | Isometric View |
-| :---: | :---: |
-| <img width="300" src="Images/Drivetrain/Top%20Drivetrain.png"> | <img width="300" src="Images/Drivetrain/Isometric%20Drivetrain.png"> |
+| :--- | :--- |
+| ![Top Drivetrain](Images/Drivetrain/Top%20Drivetrain.png) | ![Isometric Drivetrain](Images/Drivetrain/Isometric%20Drivetrain.png) |
 
 ### Intake Subsystem
 | Front View | Side View | Isometric View |
-| :---: | :---: | :---: |
-| <img width="300" src="Images/Intake/Intake%20Front.png"> | <img width="300" src="Images/Intake/Intake%20Side.png"> | <img width="300" src="Images/Intake/Intake%20Isometric.png"> |
+| :--- | :--- | :--- |
+| ![Intake Front](Images/Intake/Intake%20Front.png) | ![Intake Side](Images/Intake/Intake%20Side.png) | ![Intake Isometric](Images/Intake/Intake%20Isometric.png) |
 
 ### Indexer & Drum Shooter Gallery
-| View | Rendering |
-| :--- | :--- |
-| **Front** | <img width="300" src="Reference/Front.png"> |
-| **Back** | <img width="300" src="Reference/Back.png"> |
-| **Top** | <img width="300" src="Reference/Top.png"> |
-| **Left** | <img width="300" src="Reference/Left.png"> |
-| **Right** | <img width="300" src="Reference/Right.png"> |
-| **Isometric** | <img width="300" src="Reference/Isometric_Shooter.png"> |
+| Front | Back | Top |
+| :--- | :--- | :--- |
+| ![Shooter Front](Reference/Front.png) | ![Shooter Back](Reference/Back.png) | ![Shooter Top](Reference/Top.png) |
+| **Left** | **Right** | **Isometric** |
+| ![Shooter Left](Reference/Left.png) | ![Shooter Right](Reference/Right.png) | ![Shooter Isometric](Reference/Isometric_Shooter.png) |
 
 ### Drawer-Slider Hopper Deployment (In vs. Out)
 | View | Hopper Stowed (In) | Hopper Deployed (Out) |
 | :--- | :--- | :--- |
-| **Isometric** | <img width="300" src="Images/Isometric%20Robot/Hopper%20In.png"> | <img width="300" src="Images/Isometric%20Robot/Hopper%20Out.png"> |
-| **Side** | <img width="300" src="Images/Side%20Robot/Hopper%20In.png"> | <img width="300" src="Images/Side%20Robot/Hopper%20Out.png"> |
+| **Isometric** | ![Isometric Hopper In](Images/Isometric%20Robot/Hopper%20In.png) | ![Isometric Hopper Out](Images/Isometric%20Robot/Hopper%20Out.png) |
+| **Side** | ![Side Hopper In](Images/Side%20Robot/Hopper%20In.png) | ![Side Hopper Out](Images/Side%20Robot/Hopper%20Out.png) |
 
 ---
 
